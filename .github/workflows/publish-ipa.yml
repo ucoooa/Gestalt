@@ -12,4 +12,4 @@ jobs:
       - name: Upload to release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh release upload v1.0.0 Gestalt_v1.0.0.ipa --clobber
+        run: gh release upload v1.0.0 Gestalt_v1.0.0.ipa --clobber --repo ucoooa/Gestalt
