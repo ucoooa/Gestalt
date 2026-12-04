@@ -12,7 +12,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-REPO = os.environ.get("GITHUB_REPOSITORY", "ucuw/Gestalt")
+REPO = os.environ.get("GITHUB_REPOSITORY", "ucoooa/Gestalt")
 MAX_VERSIONS = 8
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_PATH = ROOT / "apps.json"
@@ -77,7 +77,7 @@ def main() -> None:
     releases = json.loads(http_get_bytes(api_url).decode("utf-8"))
 
     versions_out: list[dict] = []
-    bundle_id = "com.ucuw.Gestalt"
+    bundle_id = "com.ucoooa.Gestalt"
 
     for rel in releases:
         if rel.get("draft") or rel.get("prerelease"):
@@ -167,9 +167,9 @@ def main() -> None:
 
     source_doc = {
         "name": "Gestalt Official",
-        "identifier": "com.ucuw.gestalt.source",
+        "identifier": "com.ucoooa.gestalt.source",
         "subtitle": "Gestalt 官方自动更新源 (SideStore / AltStore / Feather)",
-        "description": "ucuw/Gestalt 官方软件源：基于 worse_query 的 iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语 · 防白苹果安全加固版）。每次 GitHub Release 发布自动同步。",
+        "description": "ucoooa/Gestalt 官方软件源：基于 worse_query 的 iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（中英双语 · 防白苹果安全加固版）。每次 GitHub Release 发布自动同步。",
         "iconURL": icon_url,
         "website": f"https://github.com/{REPO}",
         "tintColor": "#CF7D46",

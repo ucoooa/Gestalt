@@ -34,7 +34,7 @@
 1. 在本仓库 **Releases** 下载未签名 IPA（`Gestalt_v1.0.0.ipa`），或在 **Actions → Build IPA → Run workflow** 自行构建。
 2. 使用 SideStore / AltStore / LiveContainer 等工具自签安装；升级时直接覆盖安装。
 
-订阅源（AltStore / SideStore / LiveContainer）：`https://raw.githubusercontent.com/ucuw/Gestalt/main/apps.json`
+订阅源（AltStore / SideStore / LiveContainer）：`https://raw.githubusercontent.com/ucoooa/Gestalt/main/apps.json`
 
 ## 使用
 
@@ -44,7 +44,7 @@
 
 ## 版本
 
-- 当前版本：**v1.0.0（Build 1）**，Bundle ID `com.ucuw.Gestalt`，显示名 **Gestalt**。
+- 当前版本：**v1.0.0（Build 1）**，Bundle ID `com.ucoooa.Gestalt`，显示名 **Gestalt**。
 
 ## 许可
 
